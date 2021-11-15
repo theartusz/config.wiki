@@ -31,8 +31,7 @@ wc -l
 ```
 sudo lsof -t -i:<port number>
 ```
-  t - show only PID
-  i - show only internet connections related process
+  t - show only PID, i - show only internet connections related process
 - kill specific process
 ```
 sudo kill -9 <PID>
