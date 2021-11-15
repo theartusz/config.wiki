@@ -29,11 +29,11 @@ kubectl run curl-pod --image=radial/busyboxplus:curl -i --tty --rm
 ```
   
 # Getting secret from kubernetes resource
-[1] find where are the secrets placed:
+1. find where are the secrets placed:
 ```
 k get secrets -A
 ```
-- get the desired secret in json/yaml file:
+2. get the desired secret in json/yaml file:
 ```
 k get secrets∕<secret name> -n=<namespace> -o=json
 ```
@@ -42,7 +42,7 @@ or
 k get secrets∕<secret name> -n=<namespace> -o=yaml
 ```
   
-- pipe the result to jq/yq and fetch the desired value:
+3. pipe the result to jq/yq and fetch the desired value:
 ```
 k get secrets/alertmanager-slack-webhook -n=zeebe -o=json | jq -r '.data.webhookUrl'
 ```
@@ -51,10 +51,13 @@ k get secrets/alertmanager-slack-webhook -n=zeebe -o=json | jq -r '.data.webhook
 k get secrets/alertmanager-slack-webhook -n=zeebe -o=yaml | yq e '.data.webhookUrl' -
 ```
   
-- pipe this to base64 to see the result:
-  `k get secrets/alertmanager-slack-webhook -n=zeebe -o=json | jq -r '.data.webhookUrl' | base64 -d`
+4. pipe this to base64 to see the result:
+```k get secrets/alertmanager-slack-webhook -n=zeebe -o=json | jq -r '.data.webhookUrl' | base64 -d
+```
   or
-  `k get secrets/alertmanager-slack-webhook -n=zeebe -o=yaml | yq e '.data.webhookUrl' - | base64 -d`
+```
+k get secrets/alertmanager-slack-webhook -n=zeebe -o=yaml | yq e '.data.webhookUrl' - | base64 -d
+```
   
 # Alertmanager
 
