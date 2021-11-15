@@ -3,7 +3,7 @@
 ## git aliases
 - create alias in git, for example co for checkout:
     `git config --global alias.co checkout`
-	`git config --global alias.cob "checkout -b"`
+`git config --global alias.cob "checkout -b"`
 	`git config --global alias.cmm commit -m`
 	`git config --global alias.ap add -p`
 	`git config --global alias.poh push origin HEAD`
