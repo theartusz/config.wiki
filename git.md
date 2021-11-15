@@ -1,6 +1,6 @@
 - rename current branch
   `git branch -m <new-branch-name>`
-## git aliases
+# git aliases
 - create alias in git, for example co for checkout:
 ```
 git config --global alias.co checkout
@@ -19,7 +19,7 @@ git config --global --unset alias.co
 vim ~/.gitconfig
 ```
 ***
-## create new tag version
+# create new tag version
 - after commiting, creating pull request and merging to master branch you need to pull the latest version:
 ```
 git pull origin master
