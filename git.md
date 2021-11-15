@@ -22,7 +22,8 @@ vim ~/.gitconfig
 ## create new tag version
 - after commiting, creating pull request and merging to master branch you need to pull the latest version:
 ```
-git pull origin master```
+git pull origin master
+```
 - fetch all tags and branches from origin
 ```
 git fetch
@@ -32,11 +33,19 @@ git fetch
 git tag
 ```
 - create the (annotated tag):
-`git tag -a <tag> -m "<tag message>"`
+```
+git tag -a <tag> -m "<tag message>"
+```
 - push tag to remote
-`git push origin <tag>`
+```
+git push origin <tag>
+```
 * * *
 - delete local branch
-`git branch -d <local branch name>`
+```
+git branch -d <local branch name>
+```
 - push current local branch to remote branch with same name if it doesn't exist
-`git push origin HEAD`
+```
+git push origin HEAD
+```
