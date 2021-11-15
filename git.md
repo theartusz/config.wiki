@@ -10,7 +10,7 @@ git config --global alias.ap add -p
 git config --global alias.poh push origin HEAD
 ```
     
-- delete git alias:
+- delete git alias:\
 ```
 git config --global --unset alias.co
 ```
