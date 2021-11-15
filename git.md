@@ -15,9 +15,9 @@ git config --global alias.poh push origin HEAD
 git config --global --unset alias.co
 ```
 - show aliases
-`
+```
 vim ~/.gitconfig
-`
+```
 ***
 ## create new tag version
 - after commiting, creating pull request and merging to master branch you need to pull the latest version:
