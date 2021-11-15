@@ -1,0 +1,32 @@
+# git
+- rename current branch
+  `git branch -m <new-branch-name>`
+### git aliases
+- create alias in git, for example co for checkout:
+    `git config --global alias.co checkout`
+	`git config --global alias.cob "checkout -b"`
+	`git config --global alias.cmm commit -m`
+	`git config --global alias.ap add -p`
+	`git config --global alias.poh push origin HEAD`
+    
+- delete git alias:
+    `git config --global --unset alias.co`
+- show aliases
+  `vim ~/.gitconfig`
+***
+### create new tag version
+- after commiting, creating pull request and merging to master branch you need to pull the latest version:
+`git pull origin master`
+- fetch all tags and branches from origin
+`git fetch`
+- check if the tags were correctly fetched:
+`git tag`
+- create the (annotated tag):
+`git tag -a <tag> -m "<tag message>"`
+- push tag to remote
+`git push origin <tag>`
+* * *
+- delete local branch
+`git branch -d <local branch name>`
+- push current local branch to remote branch with same name if it doesn't exist
+`git push origin HEAD`
