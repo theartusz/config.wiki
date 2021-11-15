@@ -11,7 +11,7 @@ git config --global alias.poh push origin HEAD
 ```
     
 - delete git alias:
-    `git config --global --unset alias.co`
+```git config --global --unset alias.co```
 - show aliases
   `vim ~/.gitconfig`
 ***
