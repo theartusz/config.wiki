@@ -67,7 +67,9 @@ k get secrets/alertmanager-slack-webhook -n=zeebe -o=yaml | yq e '.data.webhookU
 - the config files from each namespace are than merged together by config handler
     
 - to access the alertmanager config file run:
-    `k get alertmanagerconfig -n=<namespace> -o=yaml`
+```
+k get alertmanagerconfig -n=<namespace> -o=yaml
+```
     
 - alertmanager matches alerts with routes based on labels:
     alertmanager:
@@ -91,7 +93,9 @@ k get secrets/alertmanager-slack-webhook -n=zeebe -o=yaml | yq e '.data.webhookU
 
 # Prometheus
 - example of prometheus cpu usage:
-  `sum(rate(container_cpu_usage_seconds_total{container!="",pod="prometheus-prometheus-operator-kube-p-prometheus-0"}[5m]))by(pod)`
+```
+sum(rate(container_cpu_usage_seconds_total{container!="",pod="prometheus-prometheus-operator-kube-p-prometheus-0"}[5m]))by(pod)
+```
 - example of prometheus memory usage:
   ``
 - helmchart values for limits in prometheus: 
