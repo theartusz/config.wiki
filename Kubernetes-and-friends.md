@@ -52,7 +52,8 @@ k get secrets/alertmanager-slack-webhook -n=zeebe -o=yaml | yq e '.data.webhookU
 ```
   
 4. pipe this to base64 to see the result:
-```k get secrets/alertmanager-slack-webhook -n=zeebe -o=json | jq -r '.data.webhookUrl' | base64 -d
+```
+k get secrets/alertmanager-slack-webhook -n=zeebe -o=json | jq -r '.data.webhookUrl' | base64 -d
 ```
   or
 ```
