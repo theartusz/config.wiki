@@ -8,9 +8,9 @@ ctrl + `
 ```
 - comment 
 ``` 
-ctrl+k -> ctrl+c
+ctrl + k -> ctrl + c
 ```
 -uncomment
 ```
-ctrl+k -> ctrl+u
+ctrl + k -> ctrl + u
 ```
