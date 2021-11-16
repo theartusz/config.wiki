@@ -20,23 +20,23 @@ vim ~/.gitconfig
 ```
 ***
 # create new tag version
-- after commiting, creating pull request and merging to master branch you need to pull the latest version:
+1. after commiting, creating pull request and merging to master branch you need to pull the latest version:
 ```
 git pull origin master
 ```
-- fetch all tags and branches from origin
+2. fetch all tags and branches from origin
 ```
 git fetch
 ```
-- check if the tags were correctly fetched:
+3. check if the tags were correctly fetched:
 ```
 git tag
 ```
-- create the (annotated tag):
+4. create the (annotated tag):
 ```
 git tag -a <tag> -m "<tag message>"
 ```
-- push tag to remote
+5. push tag to remote
 ```
 git push origin <tag>
 ```
