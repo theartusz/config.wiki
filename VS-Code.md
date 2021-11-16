@@ -10,7 +10,7 @@ ctrl + `
 ``` 
 ctrl + k -> ctrl + c
 ```
--uncomment
+- uncomment
 ```
 ctrl + k -> ctrl + u
 ```
