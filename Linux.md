@@ -13,6 +13,7 @@ ctrl + w
 - move window to different monitor
 ```
 shift + superKey + arrow
+```
 - open apps grid
 ```
 superKey + a
