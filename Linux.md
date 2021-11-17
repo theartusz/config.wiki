@@ -44,23 +44,17 @@ sudo kill -9 <PID>
 # terminator
 - vertical split
 ```
-Ctrl + Shift + e
+ctrl + shift + e
 ```
 - horizontal split
 ```
-Ctrl + Shift + o
+ctrl + shift + o
 ```
 - close terminal
 ```
-Ctrl + Shift + w
+ctrl + shift + w
 ```
 - move focus to tabs
 ```
-Alt + <arrow>
-```
-  
-# fish
-- export variable
-```
-set -x VARIABLE_NAME VARIABLE_VALUE
+alt + <arrow>
 ```
