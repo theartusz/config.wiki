@@ -14,7 +14,7 @@ So what does 99% availability mean? - It's not 1% of error ratio (percentage of 
         Example: "99.9%" availability (the so called "three 9s").
         Keyword: thresholds
 
-    SLIs: Service Level Indicators
+- SLIs: Service Level Indicators
         What you actually measure, to assertain whether your SLOs are on/off-target.
         Example: error ratios, latency
         Keyword: metrics
