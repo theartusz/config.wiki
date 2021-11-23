@@ -1,5 +1,7 @@
 - rename current branch
-  `git branch -m <new-branch-name>`
+```
+git branch -m <new-branch-name>
+```
 # git aliases
 - create alias in git, for example co for checkout:
 ```
