@@ -19,6 +19,4 @@ sh -c "$(curl -fsSL https://starship.rs/install.sh)"
 ```
 starship init fish | source
 ```
-
-
-- 
+- my prefered configuration is in `config/starship.toml` file
