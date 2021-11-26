@@ -11,6 +11,14 @@ history --show-time
 source ~/.config/fish/config.fish
 ```
 ## starship
-To enable starship add `starship init fish | source` to ~/.config/fish/config.fish
+- instalation
+```
+sh -c "$(curl -fsSL https://starship.rs/install.sh)"
+```
+- add to ~/.config/fish/config.fish
+```
+starship init fish | source
+```
+
 
 - 
