@@ -6,3 +6,7 @@ set -x VARIABLE_NAME VARIABLE_VALUE
 ```
 history --show-time
 ```
+- reload config
+```
+source ~/.config/fish/config.fish
+```
