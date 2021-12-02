@@ -10,6 +10,10 @@ history --show-time
 ```
 source ~/.config/fish/config.fish
 ```
+- create permanent alias in ~/.config/fish/config.fish
+```
+alias <desired shortcut>=<actual command>
+```
 ## starship
 - instalation
 ```
