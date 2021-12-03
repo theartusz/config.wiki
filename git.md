@@ -51,7 +51,7 @@ git branch -d <local branch name>
 ```
 git push origin HEAD
 ```
-- remove commit if it wasn't pushed yet [HEAD~1] - to 1 commit where HEAD is
+- remove commit if it wasn't pushed yet - [HEAD~1] - to 1 commit where HEAD is
 ```
 git reset --soft HEAD~1
 ```
