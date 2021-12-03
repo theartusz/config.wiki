@@ -36,7 +36,6 @@ git config --global --unset alias.co
 ```
 vim ~/.gitconfig
 ```
-***
 # create new tag version
 1. after commiting, creating pull request and merging to master branch you need to pull the latest version:
 ```
@@ -58,4 +57,3 @@ git tag -a <tag> -m "<tag message>"
 ```
 git push origin <tag>
 ```
-* * *
