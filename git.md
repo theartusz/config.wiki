@@ -2,6 +2,22 @@
 ```
 git branch -m <new-branch-name>
 ```
+- delete local branch
+```
+git branch -d <local branch name>
+```
+- push current local branch to remote branch with same name if it doesn't exist
+```
+git push origin HEAD
+```
+- remove commit if it wasn't pushed yet - [HEAD~1] - to 1 commit where HEAD is
+```
+git reset --soft HEAD~1
+```
+- unstage change 
+```
+git restore --staged <file>
+```
 # git aliases
 - create alias in git, for example co for checkout:
 ```
@@ -43,19 +59,3 @@ git tag -a <tag> -m "<tag message>"
 git push origin <tag>
 ```
 * * *
-- delete local branch
-```
-git branch -d <local branch name>
-```
-- push current local branch to remote branch with same name if it doesn't exist
-```
-git push origin HEAD
-```
-- remove commit if it wasn't pushed yet - [HEAD~1] - to 1 commit where HEAD is
-```
-git reset --soft HEAD~1
-```
-- unstage change 
-```
-git restore --staged <file>
-```
