@@ -55,3 +55,7 @@ git push origin HEAD
 ```
 git reset --soft HEAD~1
 ```
+- unstage change 
+```
+git restore --staged <file>
+```
