@@ -26,6 +26,7 @@ git config --global alias.cob "checkout -b"
 git config --global alias.cmm "commit -m"
 git config --global alias.ap "add -p"
 git config --global alias.poh "push origin HEAD"
+git config --global alias.s status
 ```
     
 - delete git alias:
