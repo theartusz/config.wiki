@@ -27,6 +27,10 @@ k create secret generic <secret-name> --from-literal=<key>=<value>
 ```
 kubectl run curl-pod --image=radial/busyboxplus:curl -i --tty --rm
 ```
+- go into pod and start bash shell
+```
+kubectl exec --stdin --tty shell-demo -- /bin/bash
+```
   
 ## getting secret from kubernetes resource
 1. find where are the secrets placed:
