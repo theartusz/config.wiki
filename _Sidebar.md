@@ -1,7 +1,4 @@
-[[Azure]]
-
-[[gh]]
-
-[[git]]
-
-[[Linux]]
+[[Azure]]\
+[[gh]]\
+[[git]]\
+[[Linux]]\
