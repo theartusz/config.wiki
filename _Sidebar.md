@@ -1,5 +1,5 @@
-[[Azure]]\
-Fish\
-[[gh]]\
-[[git]]\
-[[Linux]]\
+**[[Azure]]**\
+**[[Fish]]**\
+**[[gh]]**\
+**[[git]]**\
+**[[Linux]]**
