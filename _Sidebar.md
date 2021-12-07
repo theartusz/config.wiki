@@ -3,4 +3,6 @@
 **[[gh]]**\
 **[[git]]**\
 **[[Kubernetes and friends]]**\
-**[[Linux]]**
+**[[Linux]]**\
+**[[Software]]**\
+**[[VS Code]]**
