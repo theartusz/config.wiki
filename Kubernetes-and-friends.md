@@ -29,7 +29,7 @@ kubectl run curl-pod --image=radial/busyboxplus:curl -i --tty --rm
 ```
 - go into pod and start bash shell
 ```
-kubectl exec --stdin --tty shell-demo -- /bin/bash
+kubectl exec --stdin --tty <pod-name> -- /bin/bash
 ```
   
 ## getting secret from kubernetes resource
