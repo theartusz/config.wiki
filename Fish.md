@@ -3,6 +3,7 @@
 ```
 cp -a <config-git-repo-path>  ./.config/fish/config.fish
 ```
+## Other
 - export variable
 ```
 set -x VARIABLE_NAME VARIABLE_VALUE
