@@ -1,3 +1,8 @@
+## Setup
+- copy content of `config.fish` and paste it to `./.config/fish/config.fish`
+```
+cp -a <config-git-repo-path>  ./.config/fish/config.fish
+```
 - export variable
 ```
 set -x VARIABLE_NAME VARIABLE_VALUE
@@ -26,3 +31,4 @@ starship init fish | source
 - create soft link to starship.toml
 ```
 ln -s <config-git-repo-location> ./.config/starship.toml
+```
