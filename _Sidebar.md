@@ -1,4 +1,4 @@
-*[[Azure]]
+*[Azure](https://github.com/theartusz/config/wiki/Azure)
 *[[Fish]]
 **[[gh]]**\
 **[[git]]**\
