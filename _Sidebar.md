@@ -5,4 +5,5 @@
 * [[Kubernetes and friends]]
 * [[Linux]]
 * [[Software]]
+* [[Terraform]]
 * [[VS Code]]
