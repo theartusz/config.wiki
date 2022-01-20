@@ -1,5 +1,5 @@
 * [[Azure]]
-* [[Fish]]
+* [[Shell]]
 * [[gh]]
 * [[git]]
 * [[Kubernetes and friends]]
