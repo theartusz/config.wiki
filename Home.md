@@ -11,6 +11,8 @@
 ### Development
 - [fish shell](https://fishshell.com/) - check config on [[Shell]] page
 - [starship](https://starship.rs/) - check config on [[Shell]] page
+- [fisher](https://github.com/jorgebucaran/fisher)
+- [reply.fish](https://github.com/jorgebucaran/replay.fish)
 - [kubectl autocomplete for fish](https://github.com/evanlucas/fish-kubectl-completions)
 - [vs code](https://code.visualstudio.com/)
 - [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
