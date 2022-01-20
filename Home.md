@@ -8,7 +8,10 @@
 - [terraform](https://learn.hashicorp.com/tutorials/terraform/install-cli)
 
 ### Development
-- [fish shell](https://fishshell.com/) - check page [[Shell]]
-- [starship](https://starship.rs/) - check wpage [[Shell]]
+- [fish shell](https://fishshell.com/) - check config on [[Shell]] page
+- [starship](https://starship.rs/) - check config on [[Shell]] page
 - [kubectl autocomplete for fish](https://github.com/evanlucas/fish-kubectl-completions)
 - [vs code](https://code.visualstudio.com/)
+- [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+- [github cli](https://github.com/cli/cli)
+- [az cli](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli)
