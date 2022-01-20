@@ -6,6 +6,7 @@
 - [kubectx + kubens](https://github.com/ahmetb/kubectx)
 - [fzf](https://github.com/junegunn/fzf)
 - [terraform](https://learn.hashicorp.com/tutorials/terraform/install-cli)
+- [tfswitch](https://tfswitch.warrensbox.com/Install/)
 
 ### Development
 - [fish shell](https://fishshell.com/) - check config on [[Shell]] page
