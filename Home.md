@@ -7,6 +7,7 @@
 - [fzf](https://github.com/junegunn/fzf)
 - [terraform](https://learn.hashicorp.com/tutorials/terraform/install-cli)
 - [tfswitch](https://tfswitch.warrensbox.com/Install/)
+- [kubent](https://github.com/doitintl/kube-no-trouble) - follow the [guide](https://stepan.wtf/kubernetes-deprecated-apis-introducing-kubent/) for usage
 
 ### Development
 - [fish shell](https://fishshell.com/) - check config on [[Shell]] page
