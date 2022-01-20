@@ -11,3 +11,4 @@
 - [fish shell](https://fishshell.com/) - check page [[Shell]]
 - [starship](https://starship.rs/) - check wpage [[Shell]]
 - [kubectl autocomplete for fish](https://github.com/evanlucas/fish-kubectl-completions)
+- [vs code](https://code.visualstudio.com/)
