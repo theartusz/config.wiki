@@ -1,4 +1,4 @@
-## Setup
+## Fish setup
 - copy content of `config.fish` and paste it to `~/.config/fish/config.fish`
 ```
 cp -a <config-git-repo-path>  ~/.config/fish/config.fish
