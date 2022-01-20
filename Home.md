@@ -8,4 +8,4 @@
 
 ### Development
 - [fish shell](https://fishshell.com/)
-- [starship](https://starship.rs/) - check [[fish]]
+- [starship](https://starship.rs/) - check [[Shell]]
