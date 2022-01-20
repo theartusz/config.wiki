@@ -8,6 +8,6 @@
 - [terraform](https://learn.hashicorp.com/tutorials/terraform/install-cli)
 
 ### Development
-- [fish shell](https://fishshell.com/)
-- [starship](https://starship.rs/) - check [[Shell]]
+- [fish shell](https://fishshell.com/) - check page [[Shell]]
+- [starship](https://starship.rs/) - check wpage [[Shell]]
 - [kubectl autocomplete for fish](https://github.com/evanlucas/fish-kubectl-completions)
