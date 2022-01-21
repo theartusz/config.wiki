@@ -19,3 +19,4 @@
 - [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - [github cli](https://github.com/cli/cli)
 - [az cli](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli)
+- [DevToys](https://devtoys.app/) - Windows [DevUtils](https://devutils.app/) - Mac
