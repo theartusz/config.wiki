@@ -6,13 +6,9 @@ ctrl + \
 ```
 ctrl + j
 ```
-- comment 
+- comment/uncomment
 ``` 
-ctrl + k -> ctrl + c
-```
-- uncomment
-```
-ctrl + k -> ctrl + u
+ctrl + k -> ctrl + c/u
 ```
 - delete line
 ```
