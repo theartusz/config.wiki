@@ -19,7 +19,7 @@ git reset --soft HEAD~1
 git restore --staged <file>
 ```
 # git aliases
-- create alias in git, for example co for checkout:
+- create alias in git:
 ```
 git config --global alias.co checkout
 git config --global alias.cob "checkout -b"
