@@ -9,6 +9,7 @@
 - [tfswitch](https://tfswitch.warrensbox.com/Install/)
 - [kubent](https://github.com/doitintl/kube-no-trouble) - follow the [guide](https://stepan.wtf/kubernetes-deprecated-apis-introducing-kubent/) for usage
 - [lectl](https://github.com/sahsanu/lectl) 
+- [flux]( https://fluxcd.io/)
 
 ### Development
 - [fish shell](https://fishshell.com/) - check config on [[Shell]] page
