@@ -48,7 +48,7 @@ k get secrets∕<secret name> -n=<namespace> -o=yaml
   
 3. pipe the result to jq/yq and fetch the desired value:
 ```
-k get secrets/alertmanager-slack-webhook -n=zeebe -o=json | jq -r '.data.webhookUrl'
+k get secrets/<secret-name> -n=<ns-name> -o=json | jq -r '.data.webhookUrl'
 ```
   or
 ```
