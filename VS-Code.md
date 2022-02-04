@@ -14,3 +14,6 @@ ctrl + k -> ctrl + c/u
 ```
 ctrl + x
 ```
+- preview markdown
+```
+ctrl + k -> v
