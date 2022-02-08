@@ -31,6 +31,7 @@ kubectl run curl-pod --image=radial/busyboxplus:curl -i --tty --rm
 ```
 kubectl exec --stdin --tty <pod-name> -- /bin/bash
 ```
+- connnect to node from debug pod - [microsoft documentation](https://docs.microsoft.com/en-us/azure/aks/ssh)
 ## Do a TCP dump from a Kubernetes node or Pod
 1. start pod to debug node
 ```
