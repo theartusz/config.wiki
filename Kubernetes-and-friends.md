@@ -33,35 +33,16 @@ kubectl exec --stdin --tty <pod-name> -- /bin/bash
 ```
   
 ## getting secret from kubernetes resource
-1. find where are the secrets placed:
-```
-k get secrets -A
-```
-2. get the desired secret in json/yaml file:
-```
-k get secrets∕<secret name> -n=<namespace> -o=json
-```
-or
-```
-k get secrets∕<secret name> -n=<namespace> -o=yaml
-```
-  
-3. pipe the result to jq/yq and fetch the desired value:
-```
-k get secrets/<secret-name> -n=<ns-name> -o=json | jq -r '.data.webhookUrl'
-```
-  or
-```
-k get secrets/alertmanager-slack-webhook -n=zeebe -o=yaml | yq e '.data.webhookUrl' -
-```
-  
-4. pipe this to base64 to see the result:
 ```
 k get secrets/alertmanager-slack-webhook -n=zeebe -o=json | jq -r '.data.webhookUrl' | base64 -d
 ```
-  or
+or
 ```
 k get secrets/alertmanager-slack-webhook -n=zeebe -o=yaml | yq e '.data.webhookUrl' - | base64 -d
+```
+or
+```
+kubectl get secret <secret name> -o jsonpath="{.data.<secret key>}" | base64 -d
 ```
   
 # Alertmanager
