@@ -32,6 +32,15 @@ kubectl run curl-pod --image=radial/busyboxplus:curl -i --tty --rm
 kubectl exec --stdin --tty <pod-name> -- /bin/bash
 ```
 - connnect to node from debug pod - [microsoft documentation](https://docs.microsoft.com/en-us/azure/aks/ssh)
+## Test sql database (azure) from pod
+- create pod with sqlcmd installed
+```
+kubectl run -it sqlcmd --image=mcr.microsoft.com/mssql-tools
+```
+- send command to login to the sql database 
+```
+sqlcmd -S credit-ability-u-db-server.database.windows.net,1433 -d credit-ability-u-stacc-api-db -U stacc-db-api-user -P <skrivpassordher>
+```
 ## Do a TCP dump from a Kubernetes node or Pod
 1. start pod to debug node
 ```
