@@ -1,8 +1,4 @@
 # Kubernetes
-- list all contexts
-```
-kubectl config get-contexts
-```
 - delete context from config
 ```
 kubectl config delete-context <context-name>
