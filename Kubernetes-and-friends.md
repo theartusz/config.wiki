@@ -17,7 +17,7 @@ kubectl config rename-context old-name new-name
 ```
 - create generic secret
 ```
-k create secret generic <secret-name> --from-literal=<key>=<value>
+kubectl create secret generic <secret-name> --from-literal=<key>=<value>
 ```
 - spin up pod with busybox image which includes curl, log into it and delete after you     exit the pod
 ```
