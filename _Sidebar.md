@@ -3,6 +3,7 @@
 * [[gh]]
 * [[git]]
 * [[Kubernetes and friends]]
+  * [[Monitoring]]
 * [[Linux]]
 * [[Software]]
 * [[Terraform]]
