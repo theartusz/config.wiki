@@ -1,6 +1,19 @@
 # Welcome to the toolkit wiki!
 ## [[DevOps best practices]]
 ## Tools to use
+
+### SRE cluster tools
+- [akv2k8s](https://akv2k8s.io/)
+- prometheus
+- grafana
+- nginx
+- cillium
+- flagger
+- cert-manager
+- fluxcd 
+- argocd
+- thanos
+
 ### DevOps
 - [kubectl](https://kubernetes.io/docs/tasks/tools/)
 - [kubectx + kubens](https://github.com/ahmetb/kubectx)
@@ -23,14 +36,4 @@
 - [az cli](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli)
 - [DevToys](https://devtoys.app/) - Windows [DevUtils](https://devutils.app/) - Mac
 
-### SRE cluster tools
-- [akv2k8s](https://akv2k8s.io/)
-- prometheus
-- grafana
-- nginx
-- cillium
-- flagger
-- cert-manager
-- fluxcd 
-- argocd
-- thanos
+
