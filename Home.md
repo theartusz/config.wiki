@@ -1,4 +1,4 @@
-# Welcome to the config wiki!
+# Welcome to the toolkit wiki!
 
 ## Tools to use
 ### DevOps
