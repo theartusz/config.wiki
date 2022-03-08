@@ -29,3 +29,7 @@ sh -c "$(curl -fsSL https://starship.rs/install.sh)"
 ```
 starship init fish | source
 ```
+- create soft link to point to starship.toml
+```
+ln -s <config-git-repo-location> ~/.config/starship.toml
+```
