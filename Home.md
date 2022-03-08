@@ -22,3 +22,15 @@
 - [github cli](https://github.com/cli/cli)
 - [az cli](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli)
 - [DevToys](https://devtoys.app/) - Windows [DevUtils](https://devutils.app/) - Mac
+
+### SRE cluster tools
+- [akv2k8s](https://akv2k8s.io/)
+- prometheus
+- grafana
+- nginx
+- cillium
+- flagger
+- cert-manager
+- fluxcd 
+- argocd
+- thanos
