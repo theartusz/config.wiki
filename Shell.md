@@ -31,5 +31,5 @@ starship init fish | source
 ```
 - create soft link to point to starship.toml
 ```
-ln -s <config-git-repo-location> ~/.config/starship.toml
+sudo ln -s <config-git-repo-location> ~/.config/starship.toml
 ```
