@@ -4,5 +4,6 @@
 - tags tags tags (createdBy, team, ...)
 - have long term storage for prometheus metrics like thanos
 - export events from cluster for long time storage
+- include death man switch (opsgenie, pagerduty or something else)
 
 
