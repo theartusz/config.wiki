@@ -1,4 +1,8 @@
 - Inject secrets instead of keeping them in the cluster
 - have temporary tokens (rotate them) when accessing secrets
 - have grafana dashboard monitoring flux errors
+- tags tags tags (createdBy, team, ...)
+- have long term storage for prometheus metrics like thanos
+- export events from cluster for long time storage
+
 
