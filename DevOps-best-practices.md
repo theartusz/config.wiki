@@ -9,4 +9,7 @@
 - use dependabot/renovatebot to update dependecies automatically
 - include CODEOWNERS into each repo
 
+### Security
+- scan images/containers for vulnerabilities
+
 
