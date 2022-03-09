@@ -11,5 +11,6 @@
 
 ### Security
 - scan images/containers for vulnerabilities
+- define trafic policies between pods so only pods which should talk to each other can talk to each other (cilium)
 
 
