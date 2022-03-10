@@ -8,3 +8,5 @@
 * [[Software]]
 * [[Terraform]]
 * [[VS Code]]
+* How To
+  * [[How To: connect to AKS node with SSH]]
