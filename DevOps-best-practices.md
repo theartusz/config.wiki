@@ -8,6 +8,7 @@
 - automatic image update with flux
 - use dependabot/renovatebot to update dependecies automatically
 - include CODEOWNERS into each repo
+- autoupdate cluster (at least dev)
 
 ### Security
 - scan images/containers for vulnerabilities
