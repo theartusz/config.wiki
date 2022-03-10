@@ -9,6 +9,7 @@
 - use dependabot/renovatebot to update dependecies automatically
 - include CODEOWNERS into each repo
 - autoupdate cluster (at least dev)
+- use helm charts instead of kustomization
 
 ### Security
 - scan images/containers for vulnerabilities
