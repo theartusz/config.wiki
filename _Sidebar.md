@@ -9,7 +9,8 @@
 * [[Terraform]]
 * [[VS Code]]
 <details>
-<summary>Click to expand!</summary>
-  * How To
-    * [[How To: connect to AKS node with SSH]]
-    * [[How to: Migrere cert-manager CRD v1alpha2 til v1]]
+  <summary>How To</summary>
+
+  * [[How To: connect to AKS node with SSH]]
+  * [[How To: Migrere cert-manager CRD v1alpha2 til v1]]
+</details>
