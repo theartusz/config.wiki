@@ -8,12 +8,11 @@
 * [[Software]]
 * [[Terraform]]
 * [[VS Code]]
-* [[How To: connect Dead man's switch OpsGenie]]
 <details>
   <summary>How To</summary>
 
   * [[How To: connect to AKS node with SSH]]
   * [[How To: Migrere cert-manager CRD v1alpha2 til v1]]
-
+  * [[How To: connect Dead mans switch OpsGenie]]
 
 </details>
