@@ -10,3 +10,4 @@
 * [[VS Code]]
 * How To
   * [[How To: connect to AKS node with SSH]]
+  * [[How to: Migrere cert-manager CRD v1alpha2 til v1]]
