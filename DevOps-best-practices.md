@@ -9,6 +9,7 @@
 - include CODEOWNERS into each repo
 - auto-update cluster (at least dev)
 - use helm charts instead of kustomization
+- make backup of state everytime modyfying it
 
 ### Security
 - scan images/containers for vulnerabilities
