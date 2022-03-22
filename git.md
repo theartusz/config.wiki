@@ -18,6 +18,10 @@ git reset --soft HEAD~1
 ```
 git restore --staged <file>
 ```
+- change remote url
+```
+git remote set-url
+```
 # git aliases
 - create alias in git:
 ```
