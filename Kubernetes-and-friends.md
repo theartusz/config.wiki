@@ -37,23 +37,6 @@ kubectl run -it sqlcmd --image=mcr.microsoft.com/mssql-tools
 ```
 sqlcmd -S credit-ability-u-db-server.database.windows.net,1433 -d credit-ability-u-stacc-api-db -U stacc-db-api-user -P <skrivpassordher>
 ```
-## Do a TCP dump from a Kubernetes node or Pod
-1. start pod to debug node
-```
-kubectl debug nodes/<NODE-NAME> -it --image=mcr.microsoft.com/aks/fundamental/base-ubuntu:v0.0.11
-```
-2. install tcpdump
-```
-apt install tcpdump
-```
-3. start capturing images 
-```
-tcpdump -i eth0 tcp -w captured_packets.pcap
-```
-4. stop the capturing process manually
-```
-ctrl + c
-```
   
 ## getting secret from kubernetes resource
 ```
