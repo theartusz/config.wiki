@@ -13,6 +13,7 @@
 - fluxcd 
 - argocd
 - thanos
+- [telepresence](https://www.telepresence.io/)
 
 ### DevOps
 - [kubectl](https://kubernetes.io/docs/tasks/tools/)
@@ -24,7 +25,6 @@
 - [lectl](https://github.com/sahsanu/lectl) 
 - [flux](https://fluxcd.io/)
 - [cmctl](https://cert-manager.io/docs/usage/cmctl/)
-- [telepresence](https://www.telepresence.io/)
 
 ### Development
 - [fish shell](https://fishshell.com/) - check config on [[Shell]] page
