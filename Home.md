@@ -24,6 +24,7 @@
 - [lectl](https://github.com/sahsanu/lectl) 
 - [flux](https://fluxcd.io/)
 - [cmctl](https://cert-manager.io/docs/usage/cmctl/)
+- [telepresence](https://www.telepresence.io/)
 
 ### Development
 - [fish shell](https://fishshell.com/) - check config on [[Shell]] page
