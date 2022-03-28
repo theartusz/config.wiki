@@ -14,7 +14,7 @@
 - argocd
 - thanos
 - [telepresence](https://www.telepresence.io/)
-- [checkov](https://www.checkov.io/) policy as a code
+- [checkov](https://www.checkov.io/) - policy as a code
 
 ### DevOps
 - [kubectl](https://kubernetes.io/docs/tasks/tools/)
