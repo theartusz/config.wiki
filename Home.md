@@ -3,6 +3,7 @@
 ## Tools to use
 
 ### SRE cluster tools
+(inspiration - [Thoughtworks](https://www.thoughtworks.com/radar/tools?blipid=202203039))
 - [akv2k8s](https://akv2k8s.io/)
 - prometheus
 - grafana
