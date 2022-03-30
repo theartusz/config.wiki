@@ -22,6 +22,10 @@ git restore --staged <file>
 ```
 git remote set-url <new-remote-url>
 ```
+- list all remotes with urls
+```
+git remote -v
+```
 # git aliases
 - create alias in git:
 ```
