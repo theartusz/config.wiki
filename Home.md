@@ -16,6 +16,8 @@
 - thanos
 - [telepresence](https://www.telepresence.io/)
 - [checkov](https://www.checkov.io/) - policy as a code
+- [tfsec](https://github.com/aquasecurity/tfsec)
+- [sealed secrets](https://github.com/bitnami-labs/sealed-secrets)
 
 ### DevOps
 - [kubectl](https://kubernetes.io/docs/tasks/tools/)
