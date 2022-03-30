@@ -12,8 +12,8 @@
 - flagger
 - cert-manager
 - fluxcd 
-- argocd
-- thanos
+- [argocd](https://argoproj.github.io/cd)
+- [thanos](https://thanos.io/)
 - [telepresence](https://www.telepresence.io/)
 - [checkov](https://www.checkov.io/) - policy as a code
 - [tfsec](https://github.com/aquasecurity/tfsec)
