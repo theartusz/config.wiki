@@ -20,7 +20,7 @@ git restore --staged <file>
 ```
 - change remote url
 ```
-git remote set-url <new-remote-url>
+git remote set-url <remote-name> <new-remote-url>
 ```
 - list all remotes with urls
 ```
