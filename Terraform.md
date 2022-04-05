@@ -18,7 +18,7 @@ gives result:
   }
 }
 ```
-- terraform can have trouble tonnecting to azurerm on WSL2. In this case run (link)[https://github.com/microsoft/WSL/issues/5420#issuecomment-646479747]:
+- terraform can have trouble tonnecting to azurerm on WSL2. In this case run [https://github.com/microsoft/WSL/issues/5420#issuecomment-646479747]:
 ```
 sudo rm /etc/resolv.conf
 sudo bash -c 'echo "nameserver 8.8.8.8" > /etc/resolv.conf'
