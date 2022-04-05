@@ -26,6 +26,12 @@ git remote set-url <remote-name> <new-remote-url>
 ```
 git remote -v
 ```
+# git config
+```
+git config --global user.name "Artur Ferfecki"
+git config --global user.email "arturferfecki@protonmail.com"
+```
+
 # git aliases
 - create alias in git:
 ```
