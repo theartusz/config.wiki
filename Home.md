@@ -40,5 +40,6 @@
 - [github cli](https://github.com/cli/cli)
 - [az cli](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli)
 - [DevToys](https://devtoys.app/) - Windows [DevUtils](https://devutils.app/) - Mac
+- jq `sudo apt install jq`
 
 
