@@ -3,6 +3,10 @@
 ```
 cp -a <config-git-repo-path>  ~/.config/fish/config.fish
 ```
+- set fish as default shell
+```
+chsh -s $(which fish)
+```
 ## Other
 - export variable
 ```
