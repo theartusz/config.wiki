@@ -21,10 +21,6 @@ source ~/.config/fish/config.fish
 alias <desired shortcut>=<actual command>
 ```
 ## starship
-- instalation
-```
-sh -c "$(curl -fsSL https://starship.rs/install.sh)"
-```
 - add to ~/.config/fish/config.fish
 ```
 starship init fish | source
