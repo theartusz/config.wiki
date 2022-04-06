@@ -37,7 +37,11 @@ sudo adduser --force-badname <username>
 - after command above add the user to sudo group
 ```
 sudo adduser <username> sudo
-``` 
+```
+- change user
+```
+sudo -u <user> -s
+```
 # kill process using specific port
 - locate the PID which is using specific port
 ```
