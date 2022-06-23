@@ -29,7 +29,7 @@ alias <desired shortcut>=<actual command>
 ```
 starship init fish | source
 ```
-- create soft link to point to starship.toml
+- change default path to starship.toml
 ```
-sudo ln -s <config-git-repo-location> ~/.config/starship.toml
+set -x STARSHIP_CONFIG ~/repos/toolkit/starship.toml
 ```
