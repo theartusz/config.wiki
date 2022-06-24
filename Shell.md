@@ -16,9 +16,6 @@ chsh -s $(which fish)
 
 # install starship
 curl -sS https://starship.rs/install.sh | sh
-
-# change default starship config location
-set -x STARSHIP_CONFIG ~/repos/toolkit/starship.toml
 ```
 ## Other
 - export variable
