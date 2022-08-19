@@ -16,7 +16,7 @@ fish
 ```
 3. copy content of `config.fish` and paste it to `~/.config/fish/config.fish`
 ```
-cp -a ~/repos/toolkit/config.fish ~/.config/fish/config.fish
+cp -a ~/repos/config/config.fish ~/.config/fish/config.fish
 ```
 4. set fish as default shell
 ```
