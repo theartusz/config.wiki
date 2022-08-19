@@ -2,6 +2,10 @@
 
 1. install fish
 ```
+brew install fish 
+```
+or
+```
 sudo apt-add-repository ppa:fish-shell/release-3
 sudo apt update
 sudo apt install fish
