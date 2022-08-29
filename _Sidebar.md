@@ -1,4 +1,5 @@
 * [[Azure]]
+* [[AWS]]
 * [[Shell]]
 * [[gh]]
 * [[git]]
