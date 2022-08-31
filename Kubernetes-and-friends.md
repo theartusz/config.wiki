@@ -27,6 +27,10 @@ kubectl run curl-pod --image=radial/busyboxplus:curl -i --tty --rm
 ```
 kubectl exec --stdin --tty <pod-name> -- /bin/bash
 ```
+- delete all pods in namespace
+```
+kubectl delete pod -n <namespace> all
+```
 - connnect to node from debug pod - [microsoft documentation](https://docs.microsoft.com/en-us/azure/aks/ssh)
 ## Test sql database (azure) from pod
 - create pod with sqlcmd installed
