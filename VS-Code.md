@@ -16,4 +16,4 @@ ctrl + x
 ```
 - preview markdown
 ```
-ctrl + k -> v
+ctrl (command) + k -> v
