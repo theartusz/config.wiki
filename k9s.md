@@ -1,0 +1,1 @@
+- to use custom skins, save the skin as `skin.yml` to configuration folder of k9s (run `k9s info`)
