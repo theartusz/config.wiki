@@ -29,6 +29,7 @@
 - [lectl](https://github.com/sahsanu/lectl) 
 - [flux](https://fluxcd.io/)
 - [cmctl](https://cert-manager.io/docs/usage/cmctl/)
+- [k9s](https://k9scli.io/)
 
 ### Development
 - [fish shell](https://fishshell.com/) - check config on [[Shell]] page
