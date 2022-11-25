@@ -1,6 +1,7 @@
 * [[Azure]]
 * [[AWS]]
 * [[Shell]]
+* [[k9s]]
 * [[gh]]
 * [[git]]
 * [[Kubernetes and friends]]
