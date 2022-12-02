@@ -7,6 +7,7 @@
 * [[Kubernetes and friends]]
   * [[Monitoring]]
 * [[Linux]]
+* [[python]]
 * [[Terraform]]
 * [[VS Code]]
 * How To Articles
