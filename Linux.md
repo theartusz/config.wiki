@@ -1,3 +1,12 @@
+# Linux admin
+- check status for process
+```
+systemctl status puppet
+```
+- display log messages from processes
+```
+journalctl -u restic-backup --since 0:00
+```
 - clean terminal - equivalent to clean comand
 ```
 ctrl + l
@@ -9,22 +18,6 @@ ctrl + u
 - delete world in terminal
 ```
 ctrl + w
-```
-- move window to different monitor
-```
-shift + superKey + arrow
-```
-- open apps grid
-```
-superKey + a
-```
-- take partial screenshot
-```
-shift + prntScr
-```
-- record Ubuntu desktop
-```
-shift + strl + alt + r
 ```
 - count lines
 ```
@@ -42,6 +35,24 @@ sudo adduser <username> sudo
 ```
 sudo -u <user> -s
 ```
+# GUI
+- move window to different monitor
+```
+shift + superKey + arrow
+```
+- open apps grid
+```
+superKey + a
+```
+- take partial screenshot
+```
+shift + prntScr
+```
+- record Ubuntu desktop
+```
+shift + strl + alt + r
+```
+
 # kill process using specific port
 - locate the PID which is using specific port
 ```
