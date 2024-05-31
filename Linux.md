@@ -35,6 +35,14 @@ sudo adduser <username> sudo
 ```
 sudo -u <user> -s
 ```
+- display disk usage in human format
+```
+df -h
+```
+- check mountponts permissions
+```
+cat /proc/mounts
+```
 # GUI
 - move window to different monitor
 ```
