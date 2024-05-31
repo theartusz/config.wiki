@@ -39,6 +39,10 @@ sudo -u <user> -s
 ```
 df -h
 ```
+- observe a process continously
+```
+watch -n 2 df -h
+```
 - check mountponts permissions
 ```
 cat /proc/mounts
